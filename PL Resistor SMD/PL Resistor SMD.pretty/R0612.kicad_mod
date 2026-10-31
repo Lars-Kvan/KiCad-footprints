@@ -132,7 +132,7 @@
 		(uuid "53b8e591-8893-456c-ae5c-7b9ec98a3819")
 	)
 	(embedded_fonts no)
-	(model "${PL_FOOTPRINT_DIR}/PL Resistor SMD/3D Model/R_0612_1632Metric.step"
+	(model "${PL}/footprints/PL Resistor SMD/3D Model/R_0612_1632Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)

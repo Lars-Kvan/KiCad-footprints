@@ -22,5 +22,5 @@
 	(fp_line (start -4.100 3.000) (end -4.100 -3.000) (stroke (width 0.05) (type solid)) (layer "F.CrtYd") (uuid "95ced25e-9cd3-5122-914e-1f308e902333"))
 	(pad "1" thru_hole circle (at -2.500 0) (size 1.600 1.600) (drill 0.800) (layers "*.Cu" "*.Mask") (uuid "8c031ef1-1cca-5a51-ad0c-237bf247ec1d"))
 	(pad "2" thru_hole circle (at 2.500 0) (size 1.600 1.600) (drill 0.800) (layers "*.Cu" "*.Mask") (uuid "c46f8352-4607-5b3a-a204-0b708644d9dc"))
-	(model "${PL_FOOTPRINT_DIR}/PL Capacitor Film/3D Model/C_Film_Box_L7.2mm_W5.0mm_H10.1mm_P5.0mm.wrl" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+	(model "${PL}/footprints/PL Capacitor Film/3D Model/C_Film_Box_L7.2mm_W5.0mm_H10.1mm_P5.0mm.wrl" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )

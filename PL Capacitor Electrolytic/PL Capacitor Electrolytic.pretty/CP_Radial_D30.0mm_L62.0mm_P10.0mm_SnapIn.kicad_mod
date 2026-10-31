@@ -695,7 +695,7 @@
 		(uuid "9a8fb59c-84c0-5afd-ab8d-1b5dc0c0c953")
 	)
 	(embedded_fonts no)
-	(model "${PL_FOOTPRINT_DIR}/PL Capacitor Electrolytic/3D Model/CP_Radial_D30.0mm_L62.0mm_P10.0mm_SnapIn.wrl"
+	(model "${PL}/footprints/PL Capacitor Electrolytic/3D Model/CP_Radial_D30.0mm_L62.0mm_P10.0mm_SnapIn.wrl"
 		(offset
 			(xyz 0.0 0.0 0.0)
 		)

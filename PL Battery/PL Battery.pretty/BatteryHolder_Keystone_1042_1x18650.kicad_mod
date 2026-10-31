@@ -324,7 +324,7 @@
 		(uuid "3c1cc5db-5337-449a-99e0-15e9d7eea5e6")
 	)
 	(embedded_fonts no)
-	(model "${PL_FOOTPRINT_DIR}/PL Battery/3D Model/1042.step"
+	(model "${PL}/footprints/PL Battery/3D Model/1042.step"
 		(offset
 			(xyz 0 0 0)
 		)

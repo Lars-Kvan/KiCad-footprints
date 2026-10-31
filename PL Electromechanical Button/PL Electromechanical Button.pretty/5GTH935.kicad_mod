@@ -227,7 +227,7 @@
 		(uuid "50c1e6d0-9396-4f1c-bb11-f58c3bb3cdeb")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/larsk/Documents/footprints/PL Electromechanical Button/3D Model/5GTH9XX.stp"
+	(model "${PL}/footprints/PL Electromechanical Button/3D Model/5GTH9XX.stp"
 		(offset
 			(xyz 0 0 0)
 		)

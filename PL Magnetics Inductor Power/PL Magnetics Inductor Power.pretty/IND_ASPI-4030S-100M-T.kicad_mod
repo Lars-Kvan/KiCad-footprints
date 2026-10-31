@@ -207,7 +207,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "C:/Users/larsk/Documents/footprints/PL Magnetics Inductor Power/3D Model/ASPI-4030S-100M-T.step"
+	(model "${PL}/footprints/PL Magnetics Inductor Power/3D Model/ASPI-4030S-100M-T.step"
 		(offset
 			(xyz 0 0 0)
 		)

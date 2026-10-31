@@ -243,7 +243,7 @@
 		(uuid "a990e159-8b23-49ba-a5ab-2c118e2a7af5")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/larsk/Documents/footprints/PL Connector Terminal/3D Model/1714984.stp"
+	(model "${PL}/footprints/PL Connector Terminal/3D Model/1714984.stp"
 		(offset
 			(xyz -4.75 -7.9 0)
 		)

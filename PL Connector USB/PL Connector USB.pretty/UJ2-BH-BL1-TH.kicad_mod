@@ -380,7 +380,7 @@
 		(uuid "56626498-cdc8-437b-b5e9-2ee388cf7095")
 	)
 	(embedded_fonts no)
-	(model "${PL}/footprints/PL Connector USB/3D Models/UJ2-BH-BL1-TH--3DModel-STEP-242080.STEP"
+	(model "${PL}/footprints/PL Connector USB/3D Model/UJ2-BH-BL1-TH--3DModel-STEP-242080.STEP"
 		(offset
 			(xyz -1.25 -14.5 0)
 		)

@@ -253,7 +253,7 @@
 		(uuid "e6e3b1bc-4064-4031-9b80-d1df61337d0a")
 	)
 	(embedded_fonts no)
-	(model "${PL_FOOTPRINT_DIR}/PL Diode LED/3D Model/WS2812-2020--3DModel-STEP-1.STEP"
+	(model "${PL}/footprints/PL Diode LED/3D Model/WS2812-2020--3DModel-STEP-1.STEP"
 		(offset
 			(xyz 0 0 0)
 		)

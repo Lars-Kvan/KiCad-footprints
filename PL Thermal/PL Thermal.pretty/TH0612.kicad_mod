@@ -132,7 +132,7 @@
 		(uuid "927a77e9-ba3d-4b9e-a57e-181c49b6d2dc")
 	)
 	(embedded_fonts no)
-	(model "${PL_FOOTPRINT_DIR}/PL Thermal/3D Model/THJP0612A.stp"
+	(model "${PL}/footprints/PL Thermal/3D Model/THJP0612A.stp"
 		(offset
 			(xyz 0 0 0)
 		)

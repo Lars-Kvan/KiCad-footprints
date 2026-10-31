@@ -205,7 +205,7 @@
 		(uuid "57728e16-b94a-4654-a5a2-7ef28a0310d0")
 	)
 	(embedded_fonts no)
-	(model "${PL_FOOTPRINT_DIR}/PL Connector Header/3D Model/J_Wurth_WR-BHD_61200621621.step"
+	(model "${PL}/footprints/PL Connector Header/3D Model/J_Wurth_WR-BHD_61200621621.step"
 		(offset
 			(xyz 0 0 0)
 		)

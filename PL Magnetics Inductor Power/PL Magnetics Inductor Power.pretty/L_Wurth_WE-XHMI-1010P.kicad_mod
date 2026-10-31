@@ -225,7 +225,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${PL_FOOTPRINT_DIR}/PL Magnetics Inductor Power/3D Model/L_Wurth_WE-XHMI-1010P.step"
+	(model "${PL}/footprints/PL Magnetics Inductor Power/3D Model/L_Wurth_WE-XHMI-1010P.step"
 		(offset
 			(xyz 0 0 0)
 		)

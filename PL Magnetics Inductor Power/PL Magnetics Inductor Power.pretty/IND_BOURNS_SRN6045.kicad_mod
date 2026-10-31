@@ -273,7 +273,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${PL_FOOTPRINT_DIR}/PL Magnetics Inductor Power/3D Model/srn6045.stp"
+	(model "${PL}/footprints/PL Magnetics Inductor Power/3D Model/srn6045.stp"
 		(offset
 			(xyz 0 0 0)
 		)

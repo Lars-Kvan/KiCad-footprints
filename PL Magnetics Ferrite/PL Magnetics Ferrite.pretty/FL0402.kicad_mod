@@ -180,7 +180,7 @@
 		(uuid "d7665c55-a865-4cdb-b0d2-314795cfa913")
 	)
 	(embedded_fonts no)
-	(model "${PL}/footprints/PL Resistor SMD/3D Model/R_0402_1005Metric.step"
+	(model "${PL}/footprints/PL Magnetics Ferrite/3D Model/R_0402_1005Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)

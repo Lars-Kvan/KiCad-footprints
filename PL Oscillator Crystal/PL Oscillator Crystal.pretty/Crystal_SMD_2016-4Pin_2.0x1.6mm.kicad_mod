@@ -145,7 +145,7 @@
 		(uuid "72656f47-c76c-4b61-86ad-35d2fd9f7c20")
 	)
 	(embedded_fonts no)
-	(model "${PL_FOOTPRINT_DIR}/PL Oscillator Crystal/3D Model/Crystal_SMD_2016-4Pin_2.0x1.6mm.step"
+	(model "${PL}/footprints/PL Oscillator Crystal/3D Model/Crystal_SMD_2016-4Pin_2.0x1.6mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

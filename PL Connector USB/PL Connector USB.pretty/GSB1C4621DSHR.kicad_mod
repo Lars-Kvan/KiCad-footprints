@@ -527,7 +527,7 @@
 		(uuid "068788b5-0428-4a00-a8fd-208df2a29a45")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/larsk/OneDrive/Dokumenter/KiCad/9.0/footprints/PL Connector USB/3D Models/GSB1C4621DSHR.step"
+	(model "${PL}/footprints/PL Connector USB/3D Model/GSB1C4621DSHR.step"
 		(offset
 			(xyz 0 6.5 0.7)
 		)

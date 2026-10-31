@@ -350,7 +350,7 @@
 		(uuid "f094d11e-d8b7-4232-9d1a-cae26544cae2")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/larsk/Documents/footprints/PL Connector Header/3D Model/3220-14-0100-00.STEP"
+	(model "${PL}/footprints/PL Connector Header/3D Model/3220-14-0100-00.STEP"
 		(offset
 			(xyz 0 0 0)
 		)

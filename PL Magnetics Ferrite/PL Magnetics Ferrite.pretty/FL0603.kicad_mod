@@ -180,7 +180,7 @@
 		(uuid "24d950e4-9837-4022-b833-6f37d96620b5")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+	(model "${PL}/footprints/PL Magnetics Ferrite/3D Model/R_0603_1608Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)

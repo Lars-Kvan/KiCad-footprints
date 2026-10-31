@@ -189,7 +189,7 @@
 		(uuid "1e57eacc-e2d7-479f-a794-493e12cdfd3f")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+	(model "${PL}/footprints/PL Resistor SMD/3D Model/R_0402_1005Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)

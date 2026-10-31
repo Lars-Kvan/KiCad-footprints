@@ -1547,7 +1547,7 @@
 		(uuid "9b4a0d80-309f-4717-951b-6448e306feeb")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/larsk/Documents/footprints/PL Connector Header/3D Model/PH1RB-11-UA.STEP"
+	(model "${PL}/footprints/PL Connector Header/3D Model/PH1RB-11-UA.STEP"
 		(offset
 			(xyz 2.6 0 1.27)
 		)

@@ -210,7 +210,7 @@
 		(uuid "82a929ef-6c58-422b-b836-5bace54e1ef3")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/larsk/Documents/footprints/PL Magnetics Choke/3D Model/7448052502 (rev1).stp"
+	(model "${PL}/footprints/PL Magnetics Choke/3D Model/7448052502 (rev1).stp"
 		(offset
 			(xyz 0 0 16.5)
 		)
