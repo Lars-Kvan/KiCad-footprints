@@ -1,4 +1,4 @@
-(footprint "05-08-1681_ADI-M"
+(footprint "QFN-40-1EP_6x6mm_P0.5mm"
 	(version 20241229)
 	(generator "pcbnew")
 	(generator_version "9.0")
@@ -2336,7 +2336,7 @@
 		(uuid "c7e1a300-f047-4ee9-a00f-62e22ffc114f")
 	)
 	(embedded_fonts no)
-	(model "${PL}/footprints/PL Package DFN SON/3D Model/05-08-1681_ADI.step"
+	(model "${PL}/footprints/PL Package QFN/3D Model/05-08-1681_ADI.step"
 		(offset
 			(xyz 0 0 0)
 		)

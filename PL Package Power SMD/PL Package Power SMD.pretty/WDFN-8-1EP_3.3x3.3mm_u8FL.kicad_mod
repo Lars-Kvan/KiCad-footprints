@@ -1,4 +1,4 @@
-(footprint "TRANS_NVTFS5116PLTAG"
+(footprint "WDFN-8-1EP_3.3x3.3mm_u8FL"
 	(version 20241229)
 	(generator "pcbnew")
 	(generator_version "9.0")
@@ -14,7 +14,7 @@
 			)
 		)
 	)
-	(property "Value" "TRANS_NVTFS5116PLTAG"
+	(property "Value" "WDFN-8-1EP_3.3x3.3mm_u8FL"
 		(at 6.223 2.7686 0)
 		(layer "F.Fab")
 		(hide yes)

@@ -1,4 +1,4 @@
-(footprint "RP2350B_QFN-80_EP_10.573x10.573_Pitch0.4mm"
+(footprint "QFN-80-1EP_10x10mm_P0.4mm"
 	(version 20241229)
 	(generator "pcbnew")
 	(generator_version "9.0")
@@ -14,7 +14,7 @@
 			)
 		)
 	)
-	(property "Value" "RP2350B_QFN-80_EP_10.573x10.573_Pitch0.4mm"
+	(property "Value" "QFN-80-1EP_10x10mm_P0.4mm"
 		(at 0 6.95 0)
 		(layer "F.Fab")
 		(hide yes)

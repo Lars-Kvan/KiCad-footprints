@@ -1,4 +1,4 @@
-(footprint "D0606F_200V"
+(footprint "QFN-7_3.5x5mm_EPC23xx"
 	(version 20241229)
 	(generator "pcbnew")
 	(generator_version "9.0")

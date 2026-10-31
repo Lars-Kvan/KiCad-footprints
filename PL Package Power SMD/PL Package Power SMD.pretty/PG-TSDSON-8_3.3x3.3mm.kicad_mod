@@ -1,4 +1,4 @@
-(footprint "INF-PG-PG-TSDSON-8-33-V"
+(footprint "PG-TSDSON-8_3.3x3.3mm"
 	(version 20241229)
 	(generator "pcbnew")
 	(generator_version "9.0")
@@ -15,7 +15,7 @@
 			)
 		)
 	)
-	(property "Value" "INF-PG-PG-TSDSON-8-33-V"
+	(property "Value" "PG-TSDSON-8_3.3x3.3mm"
 		(at -0.37375 2.45 0)
 		(layer "F.Fab")
 		(hide yes)

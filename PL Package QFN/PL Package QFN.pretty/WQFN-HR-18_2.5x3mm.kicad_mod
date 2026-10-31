@@ -1,4 +1,4 @@
-(footprint "WQFN-HR18_RYK_TEX"
+(footprint "WQFN-HR-18_2.5x3mm"
 	(version 20241229)
 	(generator "pcbnew")
 	(generator_version "9.0")
@@ -16,7 +16,7 @@
 			)
 		)
 	)
-	(property "Value" "WQFN-HR18_RYK_TEX"
+	(property "Value" "WQFN-HR-18_2.5x3mm"
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")

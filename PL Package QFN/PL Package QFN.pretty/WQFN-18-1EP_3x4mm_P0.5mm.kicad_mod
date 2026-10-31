@@ -1,4 +1,4 @@
-(footprint "LMG1210RVRR"
+(footprint "WQFN-18-1EP_3x4mm_P0.5mm"
 	(version 20241229)
 	(generator "pcbnew")
 	(generator_version "9.0")
@@ -14,7 +14,7 @@
 			)
 		)
 	)
-	(property "Value" "LMG1210RVRR"
+	(property "Value" "WQFN-18-1EP_3x4mm_P0.5mm"
 		(at 3.2896 2.5064 0)
 		(layer "F.Fab")
 		(hide yes)
@@ -1071,7 +1071,7 @@
 		(uuid "32f12212-1cf6-41e5-a0d2-9f88f012f972")
 	)
 	(embedded_fonts no)
-	(model "${PL}/footprints/PL Package DFN SON/3D Model/LMG1210RVRR.step"
+	(model "${PL}/footprints/PL Package QFN/3D Model/LMG1210RVRR.step"
 		(offset
 			(xyz 0 0 0)
 		)

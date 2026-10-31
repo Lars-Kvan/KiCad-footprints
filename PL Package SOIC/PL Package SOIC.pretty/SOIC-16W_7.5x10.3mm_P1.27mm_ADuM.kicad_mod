@@ -1,4 +1,4 @@
-(footprint "SOIC127P1032X265-16N"
+(footprint "SOIC-16W_7.5x10.3mm_P1.27mm_ADuM"
 	(version 20241229)
 	(generator "pcbnew")
 	(generator_version "9.0")
@@ -14,7 +14,7 @@
 			)
 		)
 	)
-	(property "Value" "SOIC127P1032X265-16N"
+	(property "Value" "SOIC-16W_7.5x10.3mm_P1.27mm_ADuM"
 		(at 6.77 7.035 0)
 		(layer "F.Fab")
 		(hide yes)

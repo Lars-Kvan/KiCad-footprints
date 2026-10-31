@@ -1,4 +1,4 @@
-(footprint "SON65P200X200X80-7N"
+(footprint "WSON-6-1EP_2x2mm_P0.65mm"
 	(version 20241229)
 	(generator "pcbnew")
 	(generator_version "9.0")
@@ -14,7 +14,7 @@
 			)
 		)
 	)
-	(property "Value" "SON65P200X200X80-7N"
+	(property "Value" "WSON-6-1EP_2x2mm_P0.65mm"
 		(at 6.2716 1.9564 0)
 		(layer "F.Fab")
 		(hide yes)

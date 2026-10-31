@@ -1,4 +1,4 @@
-(footprint "SOP65P490X110-9N"
+(footprint "MSOP-8-1EP_3x3mm_P0.65mm"
 	(version 20241229)
 	(generator "pcbnew")
 	(generator_version "9.0")
@@ -14,7 +14,7 @@
 			)
 		)
 	)
-	(property "Value" "SOP65P490X110-9N"
+	(property "Value" "MSOP-8-1EP_3x3mm_P0.65mm"
 		(at 7.14 2.362 0)
 		(layer "F.Fab")
 		(hide yes)
@@ -268,7 +268,7 @@
 		(uuid "c2781977-59b1-42b7-8be6-164d0353de34")
 	)
 	(embedded_fonts no)
-	(model "${PL}/footprints/PL Package SOIC/3D Model/LM5085MY.step"
+	(model "${PL}/footprints/PL Package SSOP TSSOP MSOP/3D Model/LM5085MY.step"
 		(offset
 			(xyz 0 0 0)
 		)
