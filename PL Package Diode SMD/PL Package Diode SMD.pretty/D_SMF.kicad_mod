@@ -251,7 +251,7 @@
 		(uuid "b2ea035c-31c8-4a41-be2c-df9977ccf38c")
 	)
 	(embedded_fonts no)
-	(model "${PL}/footprints/PL Diode Silicon/3D Model/D_SMF.step"
+	(model "${PL}/footprints/PL Package Diode SMD/3D Model/D_SMF.step"
 		(offset
 			(xyz 0 0 0)
 		)

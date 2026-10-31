@@ -336,7 +336,7 @@
 		(uuid "6f922ad1-d004-4888-a164-2514f98a1912")
 	)
 	(embedded_fonts no)
-	(model "${PL}/footprints/PL IC Comparator/3D Model/TSOT-23-8.step"
+	(model "${PL}/footprints/PL Package SOT/3D Model/TSOT-23-8.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -807,7 +807,7 @@
 		(uuid "e9d7927e-f73c-409c-afb1-42c521a6d0fe")
 	)
 	(embedded_fonts no)
-	(model "${PL}/footprints/PL IC uC/3D Model/QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm.step"
+	(model "${PL}/footprints/PL Package QFN/3D Model/QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -387,7 +387,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${PL}/footprints/PL IC Isolator/3D Model/SSOP-16_3.9x4.9mm_P0.635mm.step"
+	(model "${PL}/footprints/PL Package SSOP TSSOP MSOP/3D Model/SSOP-16_3.9x4.9mm_P0.635mm.step"
 		(offset
 			(xyz 0 0 0)
 		)
