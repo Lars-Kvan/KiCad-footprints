@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "PEC16-4120F-S0012-1")
+	(descr "Bourns PEC16-4xxxF-Sxxxx (20mm flatted shaft, 7mm M9 bushing, w/ switch; e.g. PEC16-4220F-S0024)")
 	(tags "Undefined or Miscellaneous")
 	(property "Reference" "REF**"
 		(at 0 -9.4 0)
@@ -56,7 +56,7 @@
 		(start -8 -8.3)
 		(end -8 -3)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -66,7 +66,7 @@
 		(start -8 3)
 		(end -8 12.5)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -76,7 +76,7 @@
 		(start -8 12.5)
 		(end 8 12.5)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -86,7 +86,7 @@
 		(start -5 12.9)
 		(end -5 12.9)
 		(stroke
-			(width 0.3)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -96,7 +96,7 @@
 		(start -5 13)
 		(end -5 13)
 		(stroke
-			(width 0.3)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -106,7 +106,7 @@
 		(start 8 -8.3)
 		(end -8 -8.3)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -116,7 +116,7 @@
 		(start 8 -3)
 		(end 8 -8.3)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -126,7 +126,7 @@
 		(start 8 12.5)
 		(end 8 3)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -198,7 +198,7 @@
 		(start -8 -8.3)
 		(end 8 -8.3)
 		(stroke
-			(width 0.2)
+			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")
@@ -208,7 +208,7 @@
 		(start -8 12.5)
 		(end -8 -8.3)
 		(stroke
-			(width 0.2)
+			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")
@@ -218,7 +218,7 @@
 		(start 8 -8.3)
 		(end 8 12.5)
 		(stroke
-			(width 0.2)
+			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")
@@ -228,7 +228,7 @@
 		(start 8 12.5)
 		(end -8 12.5)
 		(stroke
-			(width 0.2)
+			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")
@@ -304,7 +304,7 @@
 	(embedded_fonts no)
 	(model "${PL}/footprints/PL Electromechanical Encoder/3D Model/PEC16-4220F-S0024.stp"
 		(offset
-			(xyz 0 0 5.47)
+			(xyz 0 0 5.5)
 		)
 		(scale
 			(xyz 1 1 1)

@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "PEC16-4120F-S0012-1")
+	(descr "Bourns PEC16-4215F-S0024 (15mm flatted shaft, 5mm M9 bushing, 24 PPR, w/ switch)")
 	(tags "Undefined or Miscellaneous")
 	(property "Reference" "REF**"
 		(at 0 -9.4 0)
@@ -234,10 +234,10 @@
 		(layer "F.Fab")
 		(uuid "565bd2f9-da2c-4125-ad1b-e6e3859a42cf")
 	)
-	(fp_text user "3d model is wrong"
+	(fp_text user "Simplified parametric STEP per Bourns pec16.pdf (15mm shaft, 5mm bushing)"
 		(at -7.1 -3.8 0)
 		(unlocked yes)
-		(layer "F.Fab")
+		(layer "Cmts.User")
 		(uuid "2010ccd6-60f9-4dea-b4da-a9a59b6bc9ac")
 		(effects
 			(font
@@ -315,15 +315,15 @@
 		(uuid "4e2acaeb-70c3-4ec0-ad9e-cdd0a7174b9e")
 	)
 	(embedded_fonts no)
-	(model "${PL}/footprints/PL Electromechanical Encoder/3D Model/PEC16-4215F-S0024.stp"
+	(model "${PL}/footprints/PL Electromechanical Encoder/3D Model/PEC16-4215F-S0024.step"
 		(offset
-			(xyz 0 0 5.5)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -90 -0 -0)
+			(xyz 0 0 0)
 		)
 	)
 )
