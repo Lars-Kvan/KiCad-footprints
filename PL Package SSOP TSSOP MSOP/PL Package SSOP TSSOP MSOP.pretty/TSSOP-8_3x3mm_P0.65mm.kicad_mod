@@ -173,7 +173,7 @@
 		(start -1.5 -0.5)
 		(end -0.5 -1.5)
 		(stroke
-			(width 0.15)
+			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")
@@ -183,7 +183,7 @@
 		(start -1.5 1.5)
 		(end -1.5 -0.5)
 		(stroke
-			(width 0.15)
+			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")
@@ -193,7 +193,7 @@
 		(start -0.5 -1.5)
 		(end 1.5 -1.5)
 		(stroke
-			(width 0.15)
+			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")
@@ -203,7 +203,7 @@
 		(start 1.5 -1.5)
 		(end 1.5 1.5)
 		(stroke
-			(width 0.15)
+			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")
@@ -213,7 +213,7 @@
 		(start 1.5 1.5)
 		(end -1.5 1.5)
 		(stroke
-			(width 0.15)
+			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")

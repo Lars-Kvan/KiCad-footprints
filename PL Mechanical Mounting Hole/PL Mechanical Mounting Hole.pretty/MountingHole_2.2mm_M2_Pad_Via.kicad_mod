@@ -168,4 +168,15 @@
 		(uuid "d1391ba5-a766-4697-a1a5-3dd76892836f")
 	)
 	(embedded_fonts no)
+	(fp_circle
+		(center 0 0)
+		(end 1.1 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "df2496e0-d715-4cad-9f64-bb6f7a2cbca5")
+	)
 )

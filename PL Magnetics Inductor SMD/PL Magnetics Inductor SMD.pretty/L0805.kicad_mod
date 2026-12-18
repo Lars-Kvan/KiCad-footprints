@@ -57,7 +57,7 @@
 		(start -0.399622 -0.56)
 		(end 0.399622 -0.56)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -67,7 +67,7 @@
 		(start -0.399622 0.56)
 		(end 0.399622 0.56)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -188,6 +188,36 @@
 		)
 		(rotate
 			(xyz 0 0 0)
+		)
+	)
+	(zone
+		(layer "F.Cu")
+		(uuid "750ec849-fb19-47e1-98d8-da072052feb3")
+		(hatch full 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -1.0 -0.45) (xy 1.0 -0.45) (xy 1.0 0.45) (xy -1.0 0.45)
+			)
 		)
 	)
 )

@@ -59,7 +59,7 @@
 		(start -11.25 -9.25)
 		(end 11.25 9.25)
 		(stroke
-			(width 0.2)
+			(width 0.15)
 			(type default)
 		)
 		(fill no)
@@ -132,7 +132,7 @@
 		(center -11 -10)
 		(end -10.9 -10)
 		(stroke
-			(width 0.2)
+			(width 0.1)
 			(type solid)
 		)
 		(fill no)

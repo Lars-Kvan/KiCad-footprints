@@ -120,17 +120,6 @@
 			)
 		)
 	)
-	(fp_text user "+"
-		(at -8 -4.1 0)
-		(layer "F.Fab")
-		(uuid "dd4686fb-b27d-43db-a37b-f725911829fa")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
 	(pad "1" thru_hole rect
 		(at -5 0)
 		(size 2 2)

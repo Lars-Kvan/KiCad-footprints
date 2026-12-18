@@ -84,7 +84,7 @@
 		(start -3.511324 0.01387)
 		(end 3.488676 0.01387)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -95,7 +95,7 @@
 		(end 3.488676 2.51387)
 		(radius 1)
 		(stroke
-			(width 0.2)
+			(width 0.15)
 			(type default)
 		)
 		(fill no)

@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "9.0")
 	(layer "F.Cu")
-	(property "Reference" "U?"
+	(property "Reference" "REF**"
 		(at -0.014967 -2.44 0)
 		(layer "F.SilkS")
 		(uuid "63648e37-f5fe-42fd-a024-f4ae9decad7d")
@@ -54,7 +54,7 @@
 		(start -13.599 -1.4395)
 		(end 13.599 -1.4395)
 		(stroke
-			(width 0.254)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -64,7 +64,7 @@
 		(start -13.599 26.3605)
 		(end -13.599 -1.4395)
 		(stroke
-			(width 0.254)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -74,7 +74,7 @@
 		(start -6.35 22.609)
 		(end -6.35 26.3605)
 		(stroke
-			(width 0.254)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -84,7 +84,7 @@
 		(start -6.35 26.3605)
 		(end -13.599 26.3605)
 		(stroke
-			(width 0.254)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -94,7 +94,7 @@
 		(start 6.5 22.609)
 		(end -6.35 22.609)
 		(stroke
-			(width 0.254)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -104,7 +104,7 @@
 		(start 6.5 26.3605)
 		(end 6.5 22.609)
 		(stroke
-			(width 0.254)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -114,7 +114,7 @@
 		(start 13.599 -1.4395)
 		(end 13.599 26.3605)
 		(stroke
-			(width 0.254)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -124,7 +124,7 @@
 		(start 13.599 26.3605)
 		(end 6.5 26.3605)
 		(stroke
-			(width 0.254)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")

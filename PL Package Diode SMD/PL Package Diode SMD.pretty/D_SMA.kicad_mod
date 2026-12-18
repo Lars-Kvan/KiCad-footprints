@@ -20,6 +20,7 @@
 		(at 0 2.6 0)
 		(layer "F.Fab")
 		(uuid "d8100462-8cef-473f-be33-7f843be6851c")
+		(hide yes)
 		(effects
 			(font
 				(size 1 1)
@@ -58,7 +59,7 @@
 		(start -3.51 -1.65)
 		(end -3.51 1.65)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -68,7 +69,7 @@
 		(start -3.51 -1.65)
 		(end 2 -1.65)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -78,7 +79,7 @@
 		(start -3.51 1.65)
 		(end 2 1.65)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")

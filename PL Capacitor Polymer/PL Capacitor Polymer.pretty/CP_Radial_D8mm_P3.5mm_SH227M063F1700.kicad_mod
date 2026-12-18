@@ -280,7 +280,7 @@
 		(center 0 0)
 		(end 4 0)
 		(stroke
-			(width 0.15)
+			(width 0.1)
 			(type solid)
 		)
 		(fill no)

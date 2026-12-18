@@ -56,7 +56,7 @@
 		(start -7.35 -1.63)
 		(end 4.85 -1.63)
 		(stroke
-			(width 0.127)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -66,7 +66,7 @@
 		(start -7.35 2.74)
 		(end -7.35 -1.63)
 		(stroke
-			(width 0.127)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -76,7 +76,7 @@
 		(start -7.35 6.61)
 		(end -7.35 14.87)
 		(stroke
-			(width 0.127)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -86,7 +86,7 @@
 		(start -7.35 14.87)
 		(end 4.85 14.87)
 		(stroke
-			(width 0.127)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -96,7 +96,7 @@
 		(start 4.85 -1.63)
 		(end 4.85 2.74)
 		(stroke
-			(width 0.127)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -106,7 +106,7 @@
 		(start 4.85 14.87)
 		(end 4.85 6.61)
 		(stroke
-			(width 0.127)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -247,7 +247,7 @@
 		(start -7.35 -1.63)
 		(end 4.85 -1.63)
 		(stroke
-			(width 0.127)
+			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")
@@ -257,7 +257,7 @@
 		(start -7.35 14.87)
 		(end -7.35 -1.63)
 		(stroke
-			(width 0.127)
+			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")
@@ -267,7 +267,7 @@
 		(start 4.85 -1.63)
 		(end 4.85 14.87)
 		(stroke
-			(width 0.127)
+			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")
@@ -277,7 +277,7 @@
 		(start 4.85 14.87)
 		(end -7.35 14.87)
 		(stroke
-			(width 0.127)
+			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")
@@ -287,7 +287,7 @@
 		(start 4.85 14.87)
 		(end 9.5 14.87)
 		(stroke
-			(width 0.127)
+			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")
@@ -297,7 +297,7 @@
 		(start 4.85 14.87)
 		(end 11.75 14.87)
 		(stroke
-			(width 0.127)
+			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")
@@ -307,23 +307,12 @@
 		(center 0 0)
 		(end 0.2 0)
 		(stroke
-			(width 0.4)
+			(width 0.1)
 			(type solid)
 		)
 		(fill no)
 		(layer "F.Fab")
 		(uuid "db05f44c-060d-4f52-a116-4a0c48167f7e")
-	)
-	(fp_text user "PCB EDGE"
-		(at 7.6 14.3 0)
-		(layer "F.Fab")
-		(uuid "dc39f2ef-52d8-419d-9fa4-4e62d01584b4")
-		(effects
-			(font
-				(size 0.63105 0.63105)
-				(thickness 0.15)
-			)
-		)
 	)
 	(pad "1" thru_hole rect
 		(at 0 0)

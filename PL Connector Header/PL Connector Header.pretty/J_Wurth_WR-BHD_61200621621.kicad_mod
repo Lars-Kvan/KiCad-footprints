@@ -62,7 +62,7 @@
 		(start -3.74 -0.825)
 		(end -3.74 0.825)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -72,7 +72,7 @@
 		(start -3.265 -5.21)
 		(end 5.805 10.29)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(fill no)
@@ -83,7 +83,7 @@
 		(start -3.1555 0.29)
 		(end -2.4305 4.79)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(fill yes)
