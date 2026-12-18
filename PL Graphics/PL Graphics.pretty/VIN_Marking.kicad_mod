@@ -115,4 +115,15 @@
 		)
 	)
 	(embedded_fonts no)
+	(fp_rect
+		(start -5.0 -2.0)
+		(end 5.0 2.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "6b91daeb-bdbb-45bd-adb7-6459f0026a8f")
+	)
 )
