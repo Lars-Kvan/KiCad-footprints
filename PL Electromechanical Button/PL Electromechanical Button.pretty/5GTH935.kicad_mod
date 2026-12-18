@@ -225,8 +225,19 @@
 		(remove_unused_layers no)
 		(uuid "50c1e6d0-9396-4f1c-bb11-f58c3bb3cdeb")
 	)
+	(fp_text user "Uses 5GTH9XX_20LED.stp body (no non-LED 5GTH9XX.stp available)"
+		(at 0 7.5 0)
+		(layer "Cmts.User")
+		(uuid "7f4d2e91-8a33-4c1b-92a1-5c0d8e2f1a90")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
 	(embedded_fonts no)
-	(model "${PL}/footprints/PL Electromechanical Button/3D Model/5GTH9XX.stp"
+	(model "${PL}/footprints/PL Electromechanical Button/3D Model/5GTH9XX_20LED.stp"
 		(offset
 			(xyz 0 0 0)
 		)
