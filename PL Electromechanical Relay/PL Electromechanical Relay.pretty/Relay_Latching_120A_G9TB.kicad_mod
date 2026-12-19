@@ -1,0 +1,89 @@
+(footprint "Relay_Latching_120A_G9TB"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Omron G9TB-U1ATH-E DC12 120A single-coil latching relay (preliminary footprint)")
+	(tags "relay latching 120A")
+	(property "Reference" "REF**"
+		(at 0 -18.200 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Relay_Latching_120A_G9TB"
+		(at 0 18.200 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -22.000 -17.000)
+		(end 22.000 17.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+	)
+	(fp_line
+		(start -22.000 -17.000)
+		(end 22.000 -17.000)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -22.000 17.000)
+		(end 22.000 17.000)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_rect
+		(start -22.500 -17.500)
+		(end 22.500 17.500)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect (at -15.0 -10.0) (size 2.2 2.2) (drill 1.2) (layers "*.Cu" "*.Mask"))
+	(pad "2" thru_hole circle (at -15.0 10.0) (size 2.2 2.2) (drill 1.2) (layers "*.Cu" "*.Mask"))
+	(pad "3" thru_hole circle (at 12.0 -10.0) (size 6.0 6.0) (drill 4.2) (layers "*.Cu" "*.Mask"))
+	(pad "4" thru_hole circle (at 12.0 10.0) (size 6.0 6.0) (drill 4.2) (layers "*.Cu" "*.Mask"))
+	(fp_text user "Verify mechanical drawing vs Omron G9TB datasheet"
+		(at 0 18.5 0)
+		(layer "Cmts.User")
+		(effects (font (size 0.8 0.8) (thickness 0.12)))
+	)
+	(embedded_fonts no)
+)
