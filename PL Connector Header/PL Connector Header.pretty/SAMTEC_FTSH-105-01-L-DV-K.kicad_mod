@@ -265,15 +265,15 @@
 		(uuid "b8e02232-85ad-498f-a8b2-d350216798bd")
 	)
 	(embedded_fonts no)
-	(model "${PL}/footprints/PL Connector Header/3D Model/FTSH-105-01-L-DV-K.step"
+		(model "${PL}/footprints/PL Connector Header/3D Model/FTSH-105-01-L-DV-K.step"
 		(offset
-			(xyz 0 0 0.5)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -90 -0 -0)
+			(xyz 0 0 0)
 		)
 	)
 )

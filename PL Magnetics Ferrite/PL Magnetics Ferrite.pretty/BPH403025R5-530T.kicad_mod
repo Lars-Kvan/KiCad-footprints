@@ -260,15 +260,15 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "C:/Users/larsk/Downloads/BPH403025R5-530T.step"
+		(model "${PL}/footprints/PL Magnetics Ferrite/3D Model/BPH403025R5-530T.step"
 		(offset
-			(xyz 0 0 0.3)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -0 -0 -0)
+			(xyz 0 0 0)
 		)
 	)
 )

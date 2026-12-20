@@ -410,7 +410,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${PL}/footprints/PL Magnetics Inductor Power/3D Model/IND_IHVR-4025JZ-3Z_VIS.step"
+		(model "${PL}/footprints/PL Magnetics Inductor Power/3D Model/IND_IHVR-4025JZ-3Z_VIS.step"
 		(offset
 			(xyz 0 0 0)
 		)
