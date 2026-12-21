@@ -1,0 +1,168 @@
+(footprint "C_Rect_L10.3mm_W4.5mm_P7.50mm_MKS4"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "C, Rect series, Radial, pin pitch=7.50mm, length*width=10.3*4.5mm^2, Capacitor, http://www.wima.com/EN/WIMA_MKS_4.pdf")
+	(tags "C Rect series Radial pin pitch 7.50mm length 10.3mm width 4.5mm Capacitor")
+	(property "Reference" "REF**"
+		(at 3.75 -3.5 0)
+		(layer "F.SilkS")
+		(uuid "e1095651-ef85-438e-a6ce-7ad421a5a3d3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "C_Rect_L10.3mm_W4.5mm_P7.50mm_MKS4"
+		(at 3.75 3.5 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "227d65f7-9390-46b9-82a6-285e14c628fa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fa06ea95-0313-46c0-821e-ad6e6f9aa2cc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fe8cfd10-e04a-433e-b37e-06f546957aaf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "capacitor/THT/other"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "52906e9f-7911-4838-8736-13c75c2afafd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.52 -2.37)
+		(end 9.02 -2.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5064389a-28d6-44fe-84c5-f317b3363f56")
+	)
+	(fp_line
+		(start -1.52 2.37)
+		(end -1.52 -2.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e2d870e6-bd03-4b8e-9e34-e20f713671cf")
+	)
+	(fp_line
+		(start 9.02 -2.37)
+		(end 9.02 2.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "890fd827-25c7-4f38-92de-12024c5d1f7b")
+	)
+	(fp_line
+		(start 9.02 2.37)
+		(end -1.52 2.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6b5f1d25-6eec-40f4-8d15-cceae8fe639d")
+	)
+	(fp_rect
+		(start -1.66 -2.5)
+		(end 9.15 2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "45bf6ade-efcc-42f0-a50d-3ac4d3c3adab")
+	)
+	(fp_rect
+		(start -1.4 -2.25)
+		(end 8.9 2.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "63b66a45-9043-4d3e-9b49-a6238a91f488")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3.75 0 0)
+		(layer "F.Fab")
+		(uuid "db679b5d-2fbf-4798-9629-d377fa5a87eb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e46958a1-e2a8-45be-8188-b10baf31452b")
+	)
+	(pad "2" thru_hole circle
+		(at 7.5 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b0408f8e-9520-4d9a-bfc7-d0ccc7e49e54")
+	)
+	(embedded_fonts no)
+	(model "${PL_FOOTPRINT_DIR}/PL Capacitor Film/3D Model/C_Rect_L10.3mm_W4.5mm_P7.50mm_MKS4.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
